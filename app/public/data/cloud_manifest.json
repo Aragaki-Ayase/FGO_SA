@@ -1,6 +1,6 @@
 {
-  "version": "202611282000",
-  "updatedAt": "2026-11-28 20:00",
+  "version": "202611291928",
+  "updatedAt": "2026-11-29 19:28",
   "counts": {
     "servant": 487,
     "craftEssence": 2721,
@@ -16,9 +16,9 @@
   "files": {
     "catalog_summary.json": "5a3c8a59191de0cc",
     "extras_catalog.json": "4602d3d3d50225a7",
-    "events_banners.json": "493ea1998b14123e",
-    "story_wars.json": "fabae41283d83c9c",
-    "servant_stories.json": "693bd473bc0b5e6e",
+    "events_banners.json": "0f3755cc94cda0d7",
+    "story_wars.json": "a5364bbb9fa5a042",
+    "servant_stories.json": "aa0538586f0ff791",
     "servants/svt_101_150.json": "d6ad0f30d6de88a3",
     "servants/svt_151_200.json": "7bb17bcbbe66df82",
     "servants/svt_1_50.json": "4dd534d3ab857ff1",
@@ -27,7 +27,7 @@
     "servants/svt_301_350.json": "29aa0f542a335efc",
     "servants/svt_351_400.json": "ee594b9b8827b80e",
     "servants/svt_401_450.json": "eb3a7cb1a6d914be",
-    "servants/svt_451_500.json": "bb1662df0f2e86ee",
+    "servants/svt_451_500.json": "015287a26ace1a7c",
     "servants/svt_51_100.json": "9e5e6f28786460b5",
     "ces/ce_1001_1200.json": "9e6b2fa1d8ca88d8",
     "ces/ce_1201_1400.json": "1d53b0734c4aa016",
