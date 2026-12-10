@@ -1,14 +1,14 @@
 {
-  "version": "202612082332",
-  "updatedAt": "2026-12-08 23:32",
+  "version": "202612100138",
+  "updatedAt": "2026-12-10 01:38",
   "counts": {
     "servant": 487,
     "craftEssence": 2723,
     "mysticCode": 0,
     "costume": 0,
     "item": 0,
-    "events": 696,
-    "banners": 700,
+    "events": 697,
+    "banners": 701,
     "storyWars": 189,
     "interludeServants": 214,
     "valentineServants": 425
@@ -16,9 +16,9 @@
   "files": {
     "catalog_summary.json": "81e50a99c4dcd8b1",
     "extras_catalog.json": "4602d3d3d50225a7",
-    "events_banners.json": "306be85c642720b3",
-    "story_wars.json": "eca0b542c1635453",
-    "servant_stories.json": "66d8a25b994838cb",
+    "events_banners.json": "9e00e668da38be90",
+    "story_wars.json": "240737a12b4c59b9",
+    "servant_stories.json": "afb60a9c09130c61",
     "servants/svt_101_150.json": "e6ad449e5e7c40e2",
     "servants/svt_151_200.json": "5f49851f0da6ec0c",
     "servants/svt_1_50.json": "807429288a6ef5d4",
