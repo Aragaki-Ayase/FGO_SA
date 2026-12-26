@@ -1,6 +1,6 @@
 {
-  "version": "202612261657",
-  "updatedAt": "2026-12-26 16:57",
+  "version": "202612261741",
+  "updatedAt": "2026-12-26 17:41",
   "counts": {
     "servant": 489,
     "craftEssence": 2730,
@@ -16,9 +16,9 @@
   "files": {
     "catalog_summary.json": "24ebeb6c0807d98f",
     "extras_catalog.json": "9c4f290e496efc5f",
-    "events_banners.json": "83b3f4c210348428",
-    "story_wars.json": "d312c6571a96dee9",
-    "servant_stories.json": "14e8561da18d4bf6",
+    "events_banners.json": "8186d8b220723457",
+    "story_wars.json": "7c02c0c2fa86eda0",
+    "servant_stories.json": "926fb3850b5a490a",
     "servants/svt_101_150.json": "76be60af74e0e23d",
     "servants/svt_151_200.json": "8ed18ef6b7589604",
     "servants/svt_1_50.json": "31dfe83181f7f7fe",
